@@ -1,0 +1,32 @@
+{
+  "id": "2a8b7559-8246-47bf-8c3c-27c386885333",
+  "title": "MundiSlash",
+  "description": "Desliza el dedo sobre sandías, piñas y cítricos en combos arcade llenos de jugo. Corta el tangelo para una explosión de frutas y esquiva las bombas.",
+  "genre": "casual",
+  "style": "anime",
+  "setting": "modern",
+  "multiplayer": false,
+  "maxPlayers": 1,
+  "status": "ready",
+  "cover": "assets/cover.png",
+  "entry": "index.html",
+  "controls": "Pulsa y arrastra sobre una tarjeta de modo para empezar. Durante la partida, arrastra a través de la fruta para cortarla y evita las bombas negras. ¡El tangelo da una explosión especial!",
+  "plays": 0,
+  "likes": 0,
+  "dislikes": 0,
+  "createdAt": "2026-11-27T07:11:34.976Z",
+  "updatedAt": "2026-11-27T07:22:24.316Z",
+  "orientation": "landscape",
+  "i18n": {
+    "es": {
+      "title": "MundiSlash",
+      "description": "Desliza el dedo sobre sandías, piñas y cítricos en combos arcade llenos de jugo. Corta el tangelo para una explosión de frutas y esquiva las bombas.",
+      "controls": "Pulsa y arrastra sobre una tarjeta de modo para empezar. Durante la partida, arrastra a través de la fruta para cortarla y evita las bombas negras. ¡El tangelo da una explosión especial!"
+    }
+  },
+  "remixOf": "fruit-slash-frenzy",
+  "source": "mine",
+  "playUrl": "/api/games/2a8b7559-8246-47bf-8c3c-27c386885333/play/index.html",
+  "playableAd": false,
+  "rawPrompt": "Swipe across flying watermelons, pineapples, and citrus in crisp arcade slicing combos—trigger multi-fruit juicy bursts while dodging sudden bombs."
+}
